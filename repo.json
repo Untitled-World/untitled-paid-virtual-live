@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-paid-virtual-live",
+  "kind": "paid_virtual_live",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-paid-virtual-live/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-paid-virtual-live/",
+  "status": "ready"
+}
